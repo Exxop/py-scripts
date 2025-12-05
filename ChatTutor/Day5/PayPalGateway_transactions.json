@@ -1,0 +1,16 @@
+[
+    {
+        "id": "5e415b63-27cb-40f8-945d-f282ee247952",
+        "amount": 250,
+        "gateway": "PayPalGateway",
+        "timestamp": "2025-10-20T17:25:54.404825",
+        "status": "refunded"
+    },
+    {
+        "id": "b376597c-2d6a-4080-8f90-ed0121bdff4f",
+        "amount": 1500,
+        "gateway": "PayPalGateway",
+        "timestamp": "2025-10-20T17:25:54.405557",
+        "status": "failed"
+    }
+]

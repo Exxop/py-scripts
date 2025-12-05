@@ -1,0 +1,16 @@
+[
+    {
+        "id": "99d172e0-0481-436e-8cb9-75e78cbe573c",
+        "amount": 9000,
+        "gateway": "StripeGateway",
+        "timestamp": "2025-10-20T17:25:54.406388",
+        "status": "success"
+    },
+    {
+        "id": "0648f3e2-45fa-4cc7-9e8e-dd45a535064c",
+        "amount": 15000,
+        "gateway": "StripeGateway",
+        "timestamp": "2025-10-20T17:25:54.407173",
+        "status": "failed"
+    }
+]
